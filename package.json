@@ -36,7 +36,7 @@
   },
   "homepage": "https://github.com/wittignl/sparkpost",
   "engines": {
-    "node": ">=12"
+    "node": ">=24.0.0"
   },
   "exports": {
     ".": {
