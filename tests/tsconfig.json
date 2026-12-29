@@ -1,5 +1,6 @@
 {
   "extends": "../tsconfig.json",
   "compilerOptions": { "rootDir": ".." },
-  "include": [".", "../vitest.setup.ts"]
+  "include": [".", "../vitest.setup.ts"],
+  "exclude": ["**/dist", "**/node_modules", "**/.*/", "./fixtures/consumer"]
 }
