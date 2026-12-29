@@ -165,7 +165,7 @@ export class SparkPost {
         }
 
         // if we don't have a fully qualified URL let's make one
-        options.uri = resolveUri(baseUrl, options.uri);
+        const uri = resolveUri(baseUrl, options.uri);
 
         // merge headers
         options.headers = merge({}, this.defaultHeaders, options.headers);
@@ -198,7 +198,7 @@ export class SparkPost {
                     method !== 'DELETE';
 
                 const axiosResponse: AxiosResponse = await axios.request({
-                    url: options.uri,
+                    url: uri,
                     method,
                     headers: options.headers,
                     params: options.qs,

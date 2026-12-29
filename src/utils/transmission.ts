@@ -83,9 +83,14 @@ export function generateHeaderTo(recipients: Recipient[]): string {
     return map(originalRecipients, (recipient: Recipient) => addressToString(recipient.address)).join(', ');
 }
 
+function isAddressObject(address: Address | string | undefined): address is Address {
+
+    return isPlainObject(address);
+}
+
 export function addressToString(address: Address | string | undefined): string | undefined {
 
-    if (isPlainObject(address)) {
+    if (isAddressObject(address)) {
 
         if (has(address, 'name')) {
 
