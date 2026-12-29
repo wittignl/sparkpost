@@ -1,3 +1,13 @@
+## [2.0.0](https://github.com/wittignl/sparkpost/compare/v1.1.1...v2.0.0) (2026-12-29)
+
+### ⚠ BREAKING CHANGES
+
+* SparkPost now requires Node.js 24 or later.
+
+### Bug Fixes
+
+* ship missing TypeScript declarations and update dependencies ([28fb469](https://github.com/wittignl/sparkpost/commit/28fb46931b204be4bcc8cf94f2ecd30618bf9d96))
+
 ## [1.1.1](https://github.com/wittignl/sparkpost/compare/v1.1.0...v1.1.1) (2026-03-26)
 
 ### Bug Fixes
